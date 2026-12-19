@@ -83,6 +83,19 @@ An AI-powered cybersecurity application designed to detect suspicious network ac
 
 **Tech:** Python · React · FastAPI · MySQL · PyTorch · SHAP
 
+#### 💰 [PocketPilot — Personal Finance Management](https://github.com/tanishv1018-hub/PocketPilot)
+
+A personal finance management PWA with secure cloud synchronization and offline functionality.
+
+- Developed expense tracking, budgeting, savings goals, and financial reporting features.
+- Integrated Supabase Authentication and PostgreSQL with Row-Level Security.
+- Implemented offline synchronization, conflict detection, and automated testing.
+- Deployed the application using Cloudflare Pages.
+
+**Tech:** JavaScript · HTML · CSS · Supabase · PostgreSQL · PWA
+
+**[Live Demo](https://pocket-pilot-3fm.pages.dev/)**
+
 #### 📚 [AI Lesson Creator — LLM-Powered Educational Content Generation](https://github.com/tanishv1018-hub/AI-Lesson-Creator)
 
 An AI-powered application that automates educational lesson creation using external research and structured quality evaluation.
