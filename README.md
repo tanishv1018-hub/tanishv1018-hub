@@ -1,7 +1,6 @@
+# Hey, I'm Tanish V 👋
 
-<h1 align="center">Hey, I'm Tanish V 👋</h1>
-
-<h3 align="center">AI & ML Undergraduate | Aspiring Software Engineer | Building AI & Full-Stack Applications</h3>
+### AI & ML Undergraduate | Aspiring Software Engineer | Building AI & Full-Stack Applications
 
 <p align="center">
   <a href="https://github.com/tanishv1018-hub">
@@ -96,6 +95,17 @@ A personal finance management PWA with secure cloud synchronization and offline 
 
 **[Live Demo](https://pocket-pilot-3fm.pages.dev/)**
 
+#### 🏢 [VenueFlow — Venue & Event Management Platform](https://github.com/tanishv1018-hub/VenueFlow)
+
+A full-stack venue and event management application featuring venue reservations, event registration, and QR-based ticket verification.
+
+- Implemented venue reservation and event registration workflows.
+- Developed authentication and role-based access control.
+- Integrated QR ticket generation and event-specific check-in verification.
+- Built REST APIs and MongoDB-backed application functionality.
+
+**Tech:** React · Node.js · Express.js · MongoDB · JWT · REST APIs · QR Codes
+
 #### 📚 [AI Lesson Creator — LLM-Powered Educational Content Generation](https://github.com/tanishv1018-hub/AI-Lesson-Creator)
 
 An AI-powered application that automates educational lesson creation using external research and structured quality evaluation.
@@ -130,7 +140,6 @@ A football-themed web application that combines player knowledge, strategy, and 
 **Tech:** React · Vite · JavaScript/TypeScript · CSS
 
 ---
-
 
 ### 🤝 Let's Connect
 
