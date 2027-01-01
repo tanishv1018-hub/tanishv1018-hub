@@ -95,6 +95,33 @@ A personal finance management PWA with secure cloud synchronization and offline 
 
 **[Live Demo](https://pocket-pilot-3fm.pages.dev/)**
 
+#### 🎨 [Muse — AI-Powered Creative Agent](https://github.com/tanishv1018-hub/Muse-AI)
+
+A conversational AI application that enables users to generate and refine images through natural-language conversations using the fal Agent SDK.
+
+- Integrated the **fal Agent SDK** for agent-driven image generation, model selection, and execution approval.
+- Implemented **context-aware image editing** using previous image artifacts within conversations.
+- Developed a responsive **Next.js and React interface** with image previews, prompt suggestions, and conversation history.
+- Implemented server-side authentication, API key protection, rate limiting, and request recovery.
+- Deployed the application on **Render** and verified the core AI workflow end to end.
+
+**Tech:** Next.js · React · TypeScript · Node.js · fal Agent SDK · Render
+
+**[Live Demo](https://muse-ai-xb5x.onrender.com)** (Reviewer access required)
+
+#### ⚽ [Footy GOAT — Interactive Football Draft Game](https://github.com/tanishv1018-hub/Footy-GOAT)
+
+A football-themed web application that combines player knowledge, strategy, and interactive gameplay.
+
+- Built an interactive football player drafting experience using **React and Vite**.
+- Designed a player pool featuring footballers with individual attributes including **Pace, Shooting, Passing, Dribbling, Defending, Physical, and IQ**.
+- Developed a player selection system that allows users to build their own football lineup.
+- Focused on responsive UI design, reusable React components, and interactive game mechanics.
+
+**Tech:** React · Vite · JavaScript/TypeScript · CSS
+
+**[Live Demo](https://footy-goat.vercel.app/)**
+
 #### 🏢 [VenueFlow — Venue & Event Management Platform](https://github.com/tanishv1018-hub/VenueFlow)
 
 A full-stack venue and event management application featuring venue reservations, event registration, and QR-based ticket verification.
@@ -128,16 +155,7 @@ A deep learning-based audio classification system designed to identify multiple 
 
 **Tech:** Python · PyTorch · TensorFlow · Librosa · Deep Learning
 
-#### ⚽ [Footy GOAT — Interactive Football Draft Game](https://github.com/tanishv1018-hub/Footy-GOAT)
 
-A football-themed web application that combines player knowledge, strategy, and interactive gameplay.
-
-- Built an interactive football player drafting experience using **React and Vite**.
-- Designed a player pool featuring footballers with individual attributes including **Pace, Shooting, Passing, Dribbling, Defending, Physical, and IQ**.
-- Developed a player selection system that allows users to build their own football lineup.
-- Focused on responsive UI design, reusable React components, and interactive game mechanics.
-
-**Tech:** React · Vite · JavaScript/TypeScript · CSS
 
 ---
 
